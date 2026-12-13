@@ -1,5 +1,7 @@
 # Extensión TDD de Hello Server
 
+**Autor**: Manuel Amado
+
 ## Entorno y versiones
 
 - **Java**: `26.0.1` (compilación con `release 25`)
